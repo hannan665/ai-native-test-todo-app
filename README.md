@@ -157,8 +157,6 @@ npm run typecheck   # tsc --noEmit
 npm run lint        # eslint
 ```
 
-CI runs lint + typecheck + drizzle schema check + vitest + build on every push (see `.github/workflows/ci.yml`).
-
 ## Tech Stack
 
 - **Next.js 16** (App Router, React Server Components, Turbopack)
